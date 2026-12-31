@@ -54,13 +54,13 @@
       TokenMeter
     </div>
     <h1>Privacy policy</h1>
-    <p class="meta">Chrome extension version 1.1.1, updated <time datetime="2026-12-30">30 December 2026</time></p>
+    <p class="meta">Chrome extension version 1.2.0, updated <time datetime="2026-12-31">31 December 2026</time></p>
     <p class="intro">TokenMeter counts tokens on your device. Your text, files and results stay in your browser unless you choose to export them. The extension sends no data to the publisher, model providers or other services.</p>
   </header>
   <section>
     <h2>What TokenMeter reads</h2>
-    <p>TokenMeter processes text you type or paste into its own text box and the names, sizes and contents of the <code>.md</code>, <code>.txt</code>, <code>.json</code>, <code>.xml</code> and <code>.csv</code> files you select or drop into its tab. These inputs may contain personal or confidential information.</p>
-    <p>TokenMeter treats files as UTF-8 text, including markup and delimiters. It does not evaluate formulas or fetch linked resources. Support for JSON, XML and CSV files starts with version 1.1.1.</p>
+    <p>TokenMeter processes text you type or paste into its own text box and the names, sizes and contents of files you select or drop into its tab. It checks the contents locally for text, regardless of the file name or extension. These inputs may contain personal or confidential information.</p>
+    <p>TokenMeter reads UTF-8 with or without a byte order mark (BOM). It also reads UTF-16LE and UTF-16BE with a BOM. If a file without a BOM cannot be read as UTF-8, TokenMeter may show a local preview. You can choose Windows-1251 or Windows-1252 or skip the file. The preview and your choice are not saved as preferences. The extension counts text including markup and delimiters. It does not run code, evaluate formulas or fetch linked resources from your files.</p>
     <p>The extension uses the tokenizer profile you select to count each source separately, display the total and prepare any export you request. It does not read other tabs, websites, chats or your browsing history. No account or API key is required.</p>
   </section>
   <section>
@@ -70,7 +70,7 @@
   </section>
   <section>
     <h2>Exports you choose to save</h2>
-    <p><strong>CSV and JSON summaries</strong> include file names, byte sizes, token counts, the profile and encoding. Entered text has its own row. Summaries omit the text itself and file contents. File names may still reveal sensitive information.</p>
+    <p><strong>CSV and JSON summaries</strong> include file names, sizes of the decoded text in UTF-8 bytes, token counts, the profile and tokenizer encoding. Entered text has its own row. Summaries omit the text itself and file contents. File names may still reveal sensitive information.</p>
     <p><strong>JSON with token text</strong> also includes the text fragments of each token. These fragments can reveal or reconstruct the source text. TokenMeter displays a warning when you select this option.</p>
     <p>Chrome saves the export to your chosen download location. Clearing TokenMeter or uninstalling it does not delete downloaded files. Delete them separately, including any copies created by backup or cloud sync services you use.</p>
   </section>
